@@ -1656,7 +1656,7 @@ msgstr ""
 msgid "Downloading Network Plugin"
 msgstr ""
 
-msgid "Downloading Bambu Network Plug-in"
+msgid "Downloading Bambu Network Plugin"
 msgstr "Siunčiamas Bambu tinklo papildinys"
 
 msgid "Login information expired. Please login again."
@@ -3734,14 +3734,14 @@ msgid "Calibration"
 msgstr "Kalibravimas"
 
 msgid ""
-"Failed to download the plug-in. Please check your firewall settings and vpn "
-"software, check and retry."
+"Failed to download the plugin. Please check your firewall settings and VPN "
+"software and retry."
 msgstr ""
 "Nepavyko atsisiųsti papildinio. Patikrinkite savo užkardos nustatymus ir VPN "
 "programinę įrangą, ir bandykite dar kartą."
 
 msgid ""
-"Failed to install the plug-in. Please check whether it is blocked or deleted "
+"Failed to install the plugin. Please check whether it is blocked or deleted "
 "by anti-virus software."
 msgstr ""
 "Nepavyko įdiegti papildinio. Patikrinkite, ar jo neblokuoja arba neištrina "
@@ -6724,7 +6724,7 @@ msgstr "Integracija nepavyko."
 msgid "Undo integration was successful."
 msgstr "Integracijos atšaukimas sėkmingas."
 
-msgid "New network plug-in available."
+msgid "New network plugin available."
 msgstr "Galimas naujas tinklo papildinys."
 
 msgid "Details"
@@ -7553,7 +7553,7 @@ msgid "Please resolve the slicing errors and publish again."
 msgstr "Prašome sutvarkyti sluoksniavimo klaidas ir publikuoti dar kartą."
 
 msgid ""
-"Network Plug-in is not detected. Network related features are unavailable."
+"Network Plugin is not detected. Network related features are unavailable."
 msgstr ""
 "Neaptiktas tinklo įskiepis. Nebus pasiekiamos su tinklu susijusios galimybės."
 
@@ -10572,7 +10572,7 @@ msgstr ""
 "atkurti. (Pabandykite įdiegti gstreamer1.0-plugins-bad arba gstreamer1.0-"
 "libav paketus, tada iš naujo paleiskite \"Orca Slicer\")"
 
-msgid "Bambu Network plug-in not detected."
+msgid "Bambu Network plugin not detected."
 msgstr "\"Bambu\" tinklo papildinys neaptiktas."
 
 msgid "Click here to download it."
@@ -10822,17 +10822,17 @@ msgstr "Leidimo pastaba"
 msgid "version %s update information:"
 msgstr "versijos %s atnaujinimo informacija:"
 
-msgid "Network plug-in update"
+msgid "Network plugin update"
 msgstr "Tinklo papildinio atnaujinimas"
 
 msgid ""
-"Click OK to update the Network plug-in when Orca Slicer launches next time."
+"Click OK to update the Network plugin when OrcaSlicer launches next time."
 msgstr ""
 "Spustelėkite OK, kad kitą kartą paleidus \"Orca Slicer\" būtų atnaujintas "
 "tinklo papildinys."
 
 #, c-format, boost-format
-msgid "A new Network plug-in (%s) is available. Do you want to install it?"
+msgid "A new Network plugin (%s) is available. Do you want to install it?"
 msgstr "Yra naujas tinklo papildinys(%s), ar norite jį įdiegti?"
 
 msgid "New version of Orca Slicer"

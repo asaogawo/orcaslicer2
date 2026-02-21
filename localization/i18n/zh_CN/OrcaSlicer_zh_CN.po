@@ -1621,7 +1621,7 @@ msgstr "正在重新加载网络插件..."
 msgid "Downloading Network Plugin"
 msgstr "正在下载网络插件"
 
-msgid "Downloading Bambu Network Plug-in"
+msgid "Downloading Bambu Network Plugin"
 msgstr "正在下载Bambu网络插件"
 
 msgid "Login information expired. Please login again."
@@ -3634,12 +3634,12 @@ msgid "Calibration"
 msgstr "校准"
 
 msgid ""
-"Failed to download the plug-in. Please check your firewall settings and vpn "
-"software, check and retry."
+"Failed to download the plugin. Please check your firewall settings and VPN "
+"software and retry."
 msgstr "插件下载失败。请检查您的防火墙设置和vpn软件,检查后重试。"
 
 msgid ""
-"Failed to install the plug-in. Please check whether it is blocked or deleted "
+"Failed to install the plugin. Please check whether it is blocked or deleted "
 "by anti-virus software."
 msgstr "安装插件失败。请检查是否被杀毒软件屏蔽或删除。"
 
@@ -6532,7 +6532,7 @@ msgstr "集成失败。"
 msgid "Undo integration was successful."
 msgstr "集成取消成功。"
 
-msgid "New network plug-in available."
+msgid "New network plugin available."
 msgstr "新的网络插件可用。"
 
 msgid "Details"
@@ -7333,7 +7333,7 @@ msgid "Please resolve the slicing errors and publish again."
 msgstr "请解决切片错误后再重新发布。"
 
 msgid ""
-"Network Plug-in is not detected. Network related features are unavailable."
+"Network Plugin is not detected. Network related features are unavailable."
 msgstr "未检测到网络插件。网络相关功能不可用。"
 
 msgid ""
@@ -10224,7 +10224,7 @@ msgstr ""
 "装 gstreamer1.0-plugins-bad 或 gstreamer1.0-libav 软件包，然后重新启动 Orca "
 "Slicer？）"
 
-msgid "Bambu Network plug-in not detected."
+msgid "Bambu Network plugin not detected."
 msgstr "未检测到Bambu网络插件。"
 
 msgid "Click here to download it."
@@ -10471,15 +10471,15 @@ msgstr "更新说明"
 msgid "version %s update information:"
 msgstr "版本 %s 更新信息"
 
-msgid "Network plug-in update"
+msgid "Network plugin update"
 msgstr "网络插件升级"
 
 msgid ""
-"Click OK to update the Network plug-in when Orca Slicer launches next time."
+"Click OK to update the Network plugin when OrcaSlicer launches next time."
 msgstr "点击\"确定\"，将在Orca Slicer下次启动之后自动升级网络插件"
 
 #, c-format, boost-format
-msgid "A new Network plug-in (%s) is available. Do you want to install it?"
+msgid "A new Network plugin (%s) is available. Do you want to install it?"
 msgstr "新的网络插件(%s) 可用，您是否需要安装它？"
 
 msgid "New version of Orca Slicer"

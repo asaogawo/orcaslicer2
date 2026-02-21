@@ -1660,7 +1660,7 @@ msgstr ""
 msgid "Downloading Network Plugin"
 msgstr ""
 
-msgid "Downloading Bambu Network Plug-in"
+msgid "Downloading Bambu Network Plugin"
 msgstr "Завантаження мережевого плагіна для принтерів Bambu"
 
 msgid "Login information expired. Please login again."
@@ -3739,15 +3739,15 @@ msgid "Calibration"
 msgstr "Калібрування"
 
 msgid ""
-"Failed to download the plug-in. Please check your firewall settings and vpn "
-"software, check and retry."
+"Failed to download the plugin. Please check your firewall settings and VPN "
+"software and retry."
 msgstr ""
 "Не вдалося завантажити плагін. Будь ласка, перевірте налаштування "
 "брандмауера та vpn\n"
 "Програмне забезпечення, перевірте та повторіть спробу."
 
 msgid ""
-"Failed to install the plug-in. Please check whether it is blocked or deleted "
+"Failed to install the plugin. Please check whether it is blocked or deleted "
 "by anti-virus software."
 msgstr ""
 "Не вдалося встановити плагін. Будь ласка, перевірте, чи він не заблокований "
@@ -6727,7 +6727,7 @@ msgstr "Інтеграція не вдалася."
 msgid "Undo integration was successful."
 msgstr "Скасувати інтеграцію вдалося."
 
-msgid "New network plug-in available."
+msgid "New network plugin available."
 msgstr "Доступний новий мережевий плагін."
 
 msgid "Details"
@@ -7561,7 +7561,7 @@ msgid "Please resolve the slicing errors and publish again."
 msgstr "Виправте помилки нарізки та опублікуйте знову."
 
 msgid ""
-"Network Plug-in is not detected. Network related features are unavailable."
+"Network Plugin is not detected. Network related features are unavailable."
 msgstr ""
 "Мережевий плагін не виявлено. Функції, пов'язані з мережею, недоступні."
 
@@ -10548,7 +10548,7 @@ msgstr ""
 "відтворення відео. (Спробуйте встановити пакети gstreamer1.0-plugins-bad або "
 "gstreamer1.0-libav, а потім перезапустіть Orca Slicer?)"
 
-msgid "Bambu Network plug-in not detected."
+msgid "Bambu Network plugin not detected."
 msgstr "Плагін мережі Bambu не виявлено."
 
 msgid "Click here to download it."
@@ -10795,17 +10795,17 @@ msgstr "Примітка до випуску"
 msgid "version %s update information:"
 msgstr "версія %s інформація про оновлення:"
 
-msgid "Network plug-in update"
+msgid "Network plugin update"
 msgstr "Оновлення мережевого плагіна"
 
 msgid ""
-"Click OK to update the Network plug-in when Orca Slicer launches next time."
+"Click OK to update the Network plugin when OrcaSlicer launches next time."
 msgstr ""
 "Натисніть OK, щоб оновити мережевий плагін під час наступного запуску Orca "
 "Slicer."
 
 #, c-format, boost-format
-msgid "A new Network plug-in (%s) is available. Do you want to install it?"
+msgid "A new Network plugin (%s) is available. Do you want to install it?"
 msgstr "Доступний новий мережевий плагін (%s), чи хочете ви встановити його?"
 
 msgid "New version of Orca Slicer"

@@ -1689,8 +1689,8 @@ msgstr "Descarga del complemento de red"
 
 # msgid "OrcaSlicer got an unhandled exception: %1%"
 # msgstr "OrcaSlicer obtuvo una excepción no manejada: %1%"
-msgid "Downloading Bambu Network Plug-in"
-msgstr "Descargando el plug-in de Red de Bambu Lab"
+msgid "Downloading Bambu Network Plugin"
+msgstr "Descarga del complemento de red Bambu Network"
 
 msgid "Login information expired. Please login again."
 msgstr "La sesión ha caducado. Por favor, inicie sesión de nuevo."
@@ -3863,14 +3863,14 @@ msgid "Calibration"
 msgstr "Calibración"
 
 msgid ""
-"Failed to download the plug-in. Please check your firewall settings and vpn "
-"software, check and retry."
+"Failed to download the plugin. Please check your firewall settings and VPN "
+"software and retry."
 msgstr ""
 "Fallo al descargar el complemento. Por favor, compruebe el cortafuegos y la "
 "vpn, e inténtelo de nuevo."
 
 msgid ""
-"Failed to install the plug-in. Please check whether it is blocked or deleted "
+"Failed to install the plugin. Please check whether it is blocked or deleted "
 "by anti-virus software."
 msgstr ""
 "Fallo al instalar el complemento. Por favor, compruebe si ha sido bloqueado o "
@@ -6951,7 +6951,7 @@ msgstr "La integración ha fallado."
 msgid "Undo integration was successful."
 msgstr "La operación de deshacer se ha realizado con éxito."
 
-msgid "New network plug-in available."
+msgid "New network plugin available."
 msgstr "Nuevo complemento de red disponible."
 
 msgid "Details"
@@ -7828,7 +7828,7 @@ msgid "Please resolve the slicing errors and publish again."
 msgstr "Por favor, resuelva los errores de laminado y publique de nuevo."
 
 msgid ""
-"Network Plug-in is not detected. Network related features are unavailable."
+"Network Plugin is not detected. Network related features are unavailable."
 msgstr "Complemento de red no detectado. Características de red no disponibles."
 
 msgid ""
@@ -11027,7 +11027,7 @@ msgstr ""
 "reproducir vídeo. (Prueba a instalar los paquetes gstreamer1.0-plugins-bad o "
 "gstreamer1.0-libav y, a continuación, reinicia Orca Slicer...)."
 
-msgid "Bambu Network plug-in not detected."
+msgid "Bambu Network plugin not detected."
 msgstr "Plugin Red Bambu no detectado."
 
 msgid "Click here to download it."
@@ -11278,17 +11278,17 @@ msgstr "Notas de versión"
 msgid "version %s update information:"
 msgstr "información de actualización de la versión %s:"
 
-msgid "Network plug-in update"
+msgid "Network plugin update"
 msgstr "Actualizar plug-in de red"
 
 msgid ""
-"Click OK to update the Network plug-in when Orca Slicer launches next time."
+"Click OK to update the Network plugin when OrcaSlicer launches next time."
 msgstr ""
 "Click en Aceptar para actualizar el plug-in de red cuando Orca Slicer vuelva "
 "a iniciarse."
 
 #, c-format, boost-format
-msgid "A new Network plug-in (%s) is available. Do you want to install it?"
+msgid "A new Network plugin (%s) is available. Do you want to install it?"
 msgstr "Un nuevo plug-in de red (%s) está disponible. ¿Desea instalarlo?"
 
 msgid "New version of Orca Slicer"
@@ -25970,9 +25970,6 @@ msgstr ""
 #~ "¿Desactivar automáticamente la ralentización del voladizo?\n"
 #~ "Sí - Activar Arachne y desactivar la ralentización del voladizo\n"
 #~ "No - No utilizar Arachne para esta impresión"
-
-#~ msgid "Downloading Bambu Network plug-in"
-#~ msgstr "Descargando el complemento Bambu Network"
 
 #~ msgid ""
 #~ "Extrusion compensation calibration is not supported when using Textured "

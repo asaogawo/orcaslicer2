@@ -1600,7 +1600,7 @@ msgstr ""
 msgid "Downloading Network Plugin"
 msgstr ""
 
-msgid "Downloading Bambu Network Plug-in"
+msgid "Downloading Bambu Network Plugin"
 msgstr ""
 
 msgid "Login information expired. Please login again."
@@ -3578,17 +3578,15 @@ msgid "Calibration"
 msgstr ""
 
 msgid ""
-"Failed to download the plug-in. Please check your firewall settings and vpn "
-"software, check and retry."
-msgstr ""
-"Failed to download the plug-in. Please check your firewall settings and vpn "
+"Failed to download the plugin. Please check your firewall settings and VPN "
 "software and retry."
+msgstr ""
 
 msgid ""
-"Failed to install the plug-in. Please check whether it is blocked or deleted "
+"Failed to install the plugin. Please check whether it is blocked or deleted "
 "by anti-virus software."
 msgstr ""
-"Failed to install the plug-in. Please check whether it is blocked or has "
+"Failed to install the plugin. Please check whether it is blocked or has "
 "been deleted by anti-virus software."
 
 msgid "click here to see more info"
@@ -6416,8 +6414,8 @@ msgstr ""
 msgid "Undo integration was successful."
 msgstr ""
 
-msgid "New network plug-in available."
-msgstr "New network plug-in available"
+msgid "New network plugin available."
+msgstr "New network plugin available"
 
 msgid "Details"
 msgstr ""
@@ -7217,7 +7215,7 @@ msgid "Please resolve the slicing errors and publish again."
 msgstr ""
 
 msgid ""
-"Network Plug-in is not detected. Network related features are unavailable."
+"Network Plugin is not detected. Network related features are unavailable."
 msgstr ""
 
 msgid ""
@@ -10008,7 +10006,7 @@ msgid ""
 "libav packages, then restart Orca Slicer?)"
 msgstr ""
 
-msgid "Bambu Network plug-in not detected."
+msgid "Bambu Network plugin not detected."
 msgstr ""
 
 msgid "Click here to download it."
@@ -10252,16 +10250,16 @@ msgstr ""
 msgid "version %s update information:"
 msgstr ""
 
-msgid "Network plug-in update"
+msgid "Network plugin update"
 msgstr ""
 
 msgid ""
-"Click OK to update the Network plug-in when Orca Slicer launches next time."
+"Click OK to update the Network plugin when OrcaSlicer launches next time."
 msgstr ""
-"Click OK to update the Network plug-in the next time Orca Slicer launches."
+"Click OK to update the Network plugin the next time Orca Slicer launches."
 
 #, c-format, boost-format
-msgid "A new Network plug-in (%s) is available. Do you want to install it?"
+msgid "A new Network plugin (%s) is available. Do you want to install it?"
 msgstr ""
 
 msgid "New version of Orca Slicer"

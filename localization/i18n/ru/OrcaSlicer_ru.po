@@ -1609,7 +1609,7 @@ msgstr "Перезагрузка сетевого плагина..."
 msgid "Downloading Network Plugin"
 msgstr "Загрузка сетевого плагина"
 
-msgid "Downloading Bambu Network Plug-in"
+msgid "Downloading Bambu Network Plugin"
 msgstr "Загрузка сетевого плагина для принтеров Bambu"
 
 msgid "Login information expired. Please login again."
@@ -3500,10 +3500,14 @@ msgstr "Файл"
 msgid "Calibration"
 msgstr "Калибровка"
 
-msgid "Failed to download the plug-in. Please check your firewall settings and vpn software, check and retry."
+msgid ""
+"Failed to download the plugin. Please check your firewall settings and VPN "
+"software and retry."
 msgstr "Не удалось загрузить плагин. Пожалуйста, проверьте настройки брандмауэра и VPN и повторите попытку."
 
-msgid "Failed to install the plug-in. Please check whether it is blocked or deleted by anti-virus software."
+msgid ""
+"Failed to install the plugin. Please check whether it is blocked or deleted "
+"by anti-virus software."
 msgstr "Не удалось установить плагин. Пожалуйста, проверьте, не заблокирован ли он или не удалён антивирусом."
 
 msgid "click here to see more info"
@@ -6316,7 +6320,7 @@ msgstr "Не удалось выполнить интеграцию."
 msgid "Undo integration was successful."
 msgstr "Отмена интеграции прошла успешно."
 
-msgid "New network plug-in available."
+msgid "New network plugin available."
 msgstr "Доступно обновление сетевого плагина."
 
 msgid "Details"
@@ -7070,7 +7074,8 @@ msgstr "Нарезка стола %d"
 msgid "Please resolve the slicing errors and publish again."
 msgstr "Пожалуйста, устраните ошибки нарезки и попробуйте опубликовать снова."
 
-msgid "Network Plug-in is not detected. Network related features are unavailable."
+msgid ""
+"Network Plugin is not detected. Network related features are unavailable."
 msgstr "Сетевой плагин не обнаружен. Сетевые функции недоступны."
 
 msgid ""
@@ -9674,7 +9679,7 @@ msgstr "При использовании компонентов BambuSource и�
 msgid "Your system is missing H.264 codecs for GStreamer, which are required to play video. (Try installing the gstreamer1.0-plugins-bad or gstreamer1.0-libav packages, then restart Orca Slicer?)"
 msgstr "В вашей системе отсутствуют кодеки H.264 для GStreamer, которые необходимы для воспроизведения видео (попробуйте установить пакеты gstreamer1.0-plugins-bad или gstreamer1.0-libav, а затем перезапустить Orca Slicer)."
 
-msgid "Bambu Network plug-in not detected."
+msgid "Bambu Network plugin not detected."
 msgstr "Сетевой плагин Bambu не обнаружен."
 
 msgid "Click here to download it."
@@ -9916,14 +9921,15 @@ msgstr "Информация о версии"
 msgid "version %s update information:"
 msgstr "Информация об изменениях в версии %s:"
 
-msgid "Network plug-in update"
+msgid "Network plugin update"
 msgstr "Обновление сетевого плагина"
 
-msgid "Click OK to update the Network plug-in when Orca Slicer launches next time."
+msgid ""
+"Click OK to update the Network plugin when OrcaSlicer launches next time."
 msgstr "Нажмите OK, чтобы обновить сетевой плагин при следующем запуске Orca Slicer."
 
 #, c-format, boost-format
-msgid "A new Network plug-in (%s) is available. Do you want to install it?"
+msgid "A new Network plugin (%s) is available. Do you want to install it?"
 msgstr "Доступен новый сетевой плагин (%s). Хотите установить?"
 
 msgid "New version of Orca Slicer"

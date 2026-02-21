@@ -1651,7 +1651,7 @@ msgstr ""
 msgid "Downloading Network Plugin"
 msgstr ""
 
-msgid "Downloading Bambu Network Plug-in"
+msgid "Downloading Bambu Network Plugin"
 msgstr "Bambu Ağ Eklentisini İndirme"
 
 msgid "Login information expired. Please login again."
@@ -3712,14 +3712,14 @@ msgid "Calibration"
 msgstr "Kalibrasyon"
 
 msgid ""
-"Failed to download the plug-in. Please check your firewall settings and vpn "
-"software, check and retry."
+"Failed to download the plugin. Please check your firewall settings and VPN "
+"software and retry."
 msgstr ""
 "Eklenti indirilemedi. Lütfen güvenlik duvarı ayarlarınızı ve vpn "
 "yazılımınızı kontrol edin, kontrol edip yeniden deneyin."
 
 msgid ""
-"Failed to install the plug-in. Please check whether it is blocked or deleted "
+"Failed to install the plugin. Please check whether it is blocked or deleted "
 "by anti-virus software."
 msgstr ""
 "Eklenti yüklenemedi. Lütfen anti-virüs yazılımı tarafından engellenip "
@@ -6686,7 +6686,7 @@ msgstr "Entegrasyon başarısız oldu."
 msgid "Undo integration was successful."
 msgstr "Entegrasyonun geri alınması başarılı oldu."
 
-msgid "New network plug-in available."
+msgid "New network plugin available."
 msgstr "Yeni ağ eklentisi mevcut."
 
 msgid "Details"
@@ -7521,7 +7521,7 @@ msgid "Please resolve the slicing errors and publish again."
 msgstr "Lütfen dilimleme hatalarını giderip tekrar yayınlayın."
 
 msgid ""
-"Network Plug-in is not detected. Network related features are unavailable."
+"Network Plugin is not detected. Network related features are unavailable."
 msgstr "Ağ Eklentisi algılanmadı. Ağla ilgili özellikler kullanılamıyor."
 
 msgid ""
@@ -10501,7 +10501,7 @@ msgstr ""
 "bileşenleri eksik. (gstreamer1.0-plugins-bad veya gstreamer1.0-libav "
 "paketlerini kurmayı deneyin, ardından Orca Slicer’ı yeniden başlatın)"
 
-msgid "Bambu Network plug-in not detected."
+msgid "Bambu Network plugin not detected."
 msgstr "Bambu Ağı eklentisi algılanmadı."
 
 msgid "Click here to download it."
@@ -10748,17 +10748,17 @@ msgstr "Sürüm notu"
 msgid "version %s update information:"
 msgstr "sürüm %s güncelleme bilgileri:"
 
-msgid "Network plug-in update"
+msgid "Network plugin update"
 msgstr "Ağ eklentisi güncellemesi"
 
 msgid ""
-"Click OK to update the Network plug-in when Orca Slicer launches next time."
+"Click OK to update the Network plugin when OrcaSlicer launches next time."
 msgstr ""
 "Orca Slicer bir sonraki sefer başlatıldığında Ağ eklentisini güncellemek "
 "için Tamam'a tıklayın."
 
 #, c-format, boost-format
-msgid "A new Network plug-in (%s) is available. Do you want to install it?"
+msgid "A new Network plugin (%s) is available. Do you want to install it?"
 msgstr "Yeni bir Ağ eklentisi(%s) mevcut, Yüklemek istiyor musunuz?"
 
 msgid "New version of Orca Slicer"
