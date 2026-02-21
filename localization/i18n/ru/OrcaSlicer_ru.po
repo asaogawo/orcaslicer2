@@ -8606,7 +8606,9 @@ msgstr "Черновая башня необходима для обнаруже
 msgid "Enabling both precise Z height and the prime tower may cause the size of prime tower to increase. Do you still want to enable?"
 msgstr "Включение настройки «Точная высота по Z» вместе с черновой башней может привести к увеличению её размера. Вы действительно хотите включить эту опцию?"
 
-msgid "Prime tower is required for clumping detection. There may be flaws on the model without prime tower. Do you still want to enable clumping detection?"
+msgid ""
+"A prime tower is required for clumping detection. There may be flaws on the "
+"model without prime tower. Do you still want to enable clumping detection?"
 msgstr "Для обнаружения налипаний на сопле требуется черновая башня, без неё на модели могут образоваться дефекты. Включить обнаружение налипаний?"
 
 msgid "A prime tower is required for smooth timelapse. There may be flaws on the model without prime tower. Do you want to enable prime tower?"
@@ -10323,7 +10325,9 @@ msgstr "Плавный режим таймлапса не поддерживае
 msgid "Clumping detection is not supported when \"by object\" sequence is enabled."
 msgstr ""
 
-msgid "Prime tower is required for clumping detection; otherwise, there may be flaws on the model."
+msgid ""
+"A prime tower is required for clumping detection; otherwise, there may be "
+"flaws on the model."
 msgstr ""
 
 msgid "Please select \"By object\" print sequence to print multiple objects in spiral vase mode."
@@ -13975,7 +13979,14 @@ msgstr ""
 "Поток для конца печати контура вазы. По умолчанию поток последнего сегмента равномерно снижается к концу до нуля, что может вызвать недоэкструзию.\n"
 "Можно указать своё конечное значение потока, чтобы избежать подобных проблем."
 
-msgid "If smooth or traditional mode is selected, a timelapse video will be generated for each print. After each layer is printed, a snapshot is taken with the chamber camera. All of these snapshots are composed into a timelapse video when printing completes. If smooth mode is selected, the toolhead will move to the excess chute after each layer is printed and then take a snapshot. Since the melt filament may leak from the nozzle during the process of taking a snapshot, prime tower is required for smooth mode to wipe nozzle."
+"If smooth or traditional mode is selected, a timelapse video will be "
+"generated for each print. After each layer is printed, a snapshot is taken "
+"with the chamber camera. All of these snapshots are composed into a "
+"timelapse video when printing completes. If smooth mode is selected, the "
+"toolhead will move to the excess chute after each layer is printed and then "
+"take a snapshot. Since the melt filament may leak from the nozzle during the "
+"process of taking a snapshot, a prime tower is required for smooth mode to "
+"wipe nozzle."
 msgstr "На протяжении всей печати встроенная камера делает снимки, которые затем объединяются в ускоренное видео. Избыточные резкие движения в кадре можно сгладить при помощи соответствующего режима; после печати каждого слоя для создания снимка экструдер будет отводиться к лотку для удаления излишков. В этом режиме необходима черновая башня для устранения возможных подтёков во время создания снимка."
 
 msgid "Traditional"
