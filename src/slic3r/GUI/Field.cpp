@@ -101,6 +101,7 @@ ThumbnailErrors validate_thumbnails_string(wxString& str, const wxString& def_ex
     return errors;
 }
 
+// Orca
 wxString get_formatted_tooltip_text(const ConfigOptionDef& opt, const t_config_option_key& id)
 {
     wxString tooltip = _(opt.tooltip);
@@ -117,21 +118,75 @@ wxString get_formatted_tooltip_text(const ConfigOptionDef& opt, const t_config_o
 
         tooltip += "\n\n" + _(L("parameter name")) + ": " + opt_id;
 
-        if (opt.type == coFloat || opt.type == coInt) {
+        wxString side_text = !opt.sidetext.empty() ? " (" + from_u8(opt.sidetext) + ")" : "";
+
+        if (opt.type == coFloat || opt.type == coInt || opt.type == coPercent || opt.type == coFloatOrPercent) {
             double default_value = 0.;
 
             if (opt.type == coFloat)
                 default_value = opt.get_default_value<ConfigOptionFloat>()->value;
             else if (opt.type == coInt)
                 default_value = opt.get_default_value<ConfigOptionInt>()->value;
+            else if (opt.type == coPercent)
+                default_value = opt.get_default_value<ConfigOptionPercent>()->value;
+            else if (opt.type == coFloatOrPercent)
+                default_value = opt.get_default_value<ConfigOptionFloatOrPercent>()->value;
 
-            tooltip += "\n\n" + _(L("Default")) + ": " + _(double_to_string(default_value));
+            tooltip += "\n\n" + _(L("Default")) + ": " + _(double_to_string(default_value)) + side_text;
 
-            if (opt.min > -FLT_MAX && opt.max < FLT_MAX) {
-                tooltip += "\n" + _(L("Range")) + ": [" + 
-                    _(double_to_string(opt.min)) + ", " + 
-                    _(double_to_string(opt.max)) + "]";
+            if (const Preset* print_parent_preset = wxGetApp().preset_bundle->prints.get_selected_preset_parent())
+            {
+                const DynamicPrintConfig& parent_config = print_parent_preset->config;
+
+                if (parent_config.has(opt_id)) {
+                    double parent_default_value = 0.;
+
+                    if (opt.type == coFloat)
+                        parent_default_value = parent_config.option<ConfigOptionFloat>(opt_id)->value;
+                    else if (opt.type == coInt)
+                        parent_default_value = parent_config.option<ConfigOptionInt>(opt_id)->value;
+                    else if (opt.type == coPercent)
+                        parent_default_value = parent_config.option<ConfigOptionPercent>(opt_id)->value;
+                    else if (opt.type == coFloatOrPercent)
+                        parent_default_value = parent_config.option<ConfigOptionFloatOrPercent>(opt_id)->value;
+
+                    if (parent_default_value != default_value)
+                        tooltip += "\n" + _(L("Parent default")) + ": " + _(double_to_string(parent_default_value)) + side_text;
+                }
             }
+        } else if (opt.type == coBool || opt.type == coString) {
+            std::string default_value = "";
+
+            if (opt.type == coString)
+                default_value = opt.get_default_value<ConfigOptionString>()->value;
+            else if (opt.type == coBool)
+                default_value = opt.get_default_value<ConfigOptionBool>()->value ? "true" : "false";
+
+            tooltip += "\n\n" + _(L("Default")) + ": " + 
+                (default_value.empty() ? _(L("Empty string")) : _(default_value) + side_text);
+
+            if (const Preset* print_parent_preset = wxGetApp().preset_bundle->prints.get_selected_preset_parent()) {
+                const DynamicPrintConfig& parent_config = print_parent_preset->config;
+
+                if (parent_config.has(opt_id)) {
+                    std::string parent_default_value = "";
+
+                    if (opt.type == coString)
+                        parent_default_value = parent_config.option<ConfigOptionString>(opt_id)->value;
+                    else if (opt.type == coBool)
+                        parent_default_value = parent_config.option<ConfigOptionBool>(opt_id)->value ? "true" : "false";
+
+                    if (parent_default_value != default_value)
+                        tooltip += "\n" + _(L("Parent default")) + ": " +
+                            (default_value.empty() ? _(L("Empty string")) : _(default_value) + side_text);
+                }
+            }
+        }
+
+        if (opt.min > -FLT_MAX && opt.max < FLT_MAX) {
+            tooltip += "\n" + _(L("Range")) + ": [" + 
+                _(double_to_string(opt.min)) + ", " + 
+                _(double_to_string(opt.max)) + "]";
         }
 
         return tooltip;
